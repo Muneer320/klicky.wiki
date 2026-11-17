@@ -18,7 +18,7 @@ Quitting a desktop helper and stopping the engine are separate actions where the
 ## Find your platform’s details
 
 - [Windows tray and installation](https://github.com/Muneer320/klicky/blob/master/docs/WINDOWS.md)
-- [macOS menu bar](https://github.com/Muneer320/klicky/blob/master/docs/MACOS_MENU.md)
+- [macOS menu bar](https://github.com/Muneer320/klicky/blob/master/docs/INSTALLATION.md#macos)
 - [Klicky Bar setup, placement and removal](https://github.com/Muneer320/klicky/blob/master/docs/OMARCHY.md)
 - [CLI commands and status](https://github.com/Muneer320/klicky/blob/master/docs/CLI.md)
 
