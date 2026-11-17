@@ -1,0 +1,21 @@
+### Klicky guide
+
+- [Home](https://github.com/Muneer320/klicky/wiki)
+- [Getting started](https://github.com/Muneer320/klicky/wiki/Getting-started)
+- [Desktop controls](https://github.com/Muneer320/klicky/wiki/Desktop-controls)
+- [Troubleshooting](https://github.com/Muneer320/klicky/blob/master/docs/TROUBLESHOOTING.md)
+- [Full user guide](https://klicky.muneer320.tech/guide.html)
+
+### Make it yours
+
+- [Sound packs](https://github.com/Muneer320/klicky/blob/master/docs/SOUND_PACKS.md)
+- [Configuration](https://github.com/Muneer320/klicky/blob/master/docs/CONFIGURATION.md)
+- [CLI reference](https://github.com/Muneer320/klicky/blob/master/docs/CLI.md)
+
+### Join in
+
+- [Questions and answers](https://github.com/Muneer320/klicky/discussions/categories/q-a)
+- [Ideas](https://github.com/Muneer320/klicky/discussions/categories/ideas)
+- [Share your setup](https://github.com/Muneer320/klicky/discussions/categories/show-and-tell)
+- [Contributing](https://github.com/Muneer320/klicky/blob/master/CONTRIBUTING.md)
+- [Sponsor](https://github.com/sponsors/Muneer320)
