@@ -1,32 +1,39 @@
-# Welcome to Klicky
+<p><a href="https://klicky.muneer320.tech/#demo"><img src="https://raw.githubusercontent.com/Muneer320/klicky/master/assets/branding/social-preview.jpg" width="640" alt="Klicky, a little sound for every keystroke. Watch the demo."></a></p>
 
-Mechanical keyboard sounds for Linux, macOS and Windows 11. Pick a sound pack, set the volume and keep typing.
+# A little sound for every keystroke
 
-## Get started
+Klicky brings mechanical keyboard sounds to **Linux, macOS and Windows 11**. Pick a pack, set the volume and carry on typing. There’s a curious little resident under your keys, and it loves a good rhythm.
 
-- [Install Klicky](https://klicky.muneer320.tech/#install): choose your operating system and preferred installation method.
-- [Watch the demo](https://klicky.muneer320.tech/#demo) or [listen to the ten included packs](https://klicky.muneer320.tech/#sounds).
-- [Everyday controls and setup](https://klicky.muneer320.tech/guide.html).
+[Watch the demo](https://klicky.muneer320.tech/#demo) · [Listen to the packs](https://klicky.muneer320.tech/#sounds) · [Install Klicky](https://klicky.muneer320.tech/#install)
 
-## Find the right guide
+## What would you like to do?
 
-| I want to… | Start here |
+| Start here | What you’ll find |
 | --- | --- |
-| Install, update or uninstall | [Installation guide](https://github.com/Muneer320/klicky/blob/master/docs/INSTALLATION.md) |
-| Fix a setup or playback problem | [Troubleshooting](https://github.com/Muneer320/klicky/blob/master/docs/TROUBLESHOOTING.md) |
-| Use the Windows tray or Store app | [Windows guide](https://github.com/Muneer320/klicky/blob/master/docs/WINDOWS.md) |
-| Use the macOS menu bar | [macOS menu guide](https://github.com/Muneer320/klicky/blob/master/docs/MACOS_MENU.md) |
-| Set up Klicky Bar on Omarchy | [Omarchy guide](https://github.com/Muneer320/klicky/blob/master/docs/OMARCHY.md) |
-| Add my own sounds | [Sound-pack guide](https://github.com/Muneer320/klicky/blob/master/docs/SOUND_PACKS.md) |
-| Understand permissions and privacy | [Security policy](https://github.com/Muneer320/klicky/blob/master/SECURITY.md) |
-| Understand the code | [Architecture](https://github.com/Muneer320/klicky/blob/master/docs/ARCHITECTURE.md) |
+| **[Getting started](https://github.com/Muneer320/klicky/wiki/Getting-started)** | Choose an installation, try your first sounds and understand setup permissions. |
+| **[Desktop controls](https://github.com/Muneer320/klicky/wiki/Desktop-controls)** | Find the tray, menu bar or Omarchy controls; understand pause, mute and stop. |
+| **[Troubleshooting](https://github.com/Muneer320/klicky/blob/master/docs/TROUBLESHOOTING.md)** | Work through no sound, delays and installation problems. |
+| **[Ask the community](https://github.com/Muneer320/klicky/discussions/categories/q-a)** | Get help with your setup or usage questions. |
 
-## Join in
+## Go a little deeper
 
-Ask usage questions in [Q&A](https://github.com/Muneer320/klicky/discussions/categories/q-a), suggest improvements in [Ideas](https://github.com/Muneer320/klicky/discussions/categories/ideas), or share your setup in [Show and tell](https://github.com/Muneer320/klicky/discussions/categories/show-and-tell). For reproducible bugs, use [Issues](https://github.com/Muneer320/klicky/issues/new/choose). Report security vulnerabilities [privately](https://github.com/Muneer320/klicky/security/advisories/new).
+| Topic | Maintained guide |
+| --- | --- |
+| Installation, upgrades and removal | [Installation](https://github.com/Muneer320/klicky/blob/master/docs/INSTALLATION.md) |
+| Windows tray and Store app | [Windows](https://github.com/Muneer320/klicky/blob/master/docs/WINDOWS.md) |
+| macOS menu bar | [macOS controls](https://github.com/Muneer320/klicky/blob/master/docs/MACOS_MENU.md) |
+| Klicky Bar on Omarchy | [Omarchy](https://github.com/Muneer320/klicky/blob/master/docs/OMARCHY.md) |
+| Settings and terminal commands | [Configuration](https://github.com/Muneer320/klicky/blob/master/docs/CONFIGURATION.md) · [CLI](https://github.com/Muneer320/klicky/blob/master/docs/CLI.md) |
+| Custom recordings | [Sound packs](https://github.com/Muneer320/klicky/blob/master/docs/SOUND_PACKS.md) |
+| Permissions and privacy | [Security](https://github.com/Muneer320/klicky/blob/master/SECURITY.md) · [Privacy](https://klicky.muneer320.tech/privacy.html) |
+| Internals and contributing | [Architecture](https://github.com/Muneer320/klicky/blob/master/docs/ARCHITECTURE.md) · [Contributing](https://github.com/Muneer320/klicky/blob/master/CONTRIBUTING.md) |
 
-Want to contribute? Read [Contributing](https://github.com/Muneer320/klicky/blob/master/CONTRIBUTING.md) and browse [good first issues](https://github.com/Muneer320/klicky/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+The wiki is your starting point. Detailed commands and platform guides live with the code so they can be reviewed and updated alongside each release.
 
-The linked guides live with the code and are the maintained source for commands and platform details. This wiki helps you find them without duplicating installation instructions.
+## Make yourself at home
 
-Built and maintained by [Muneer Alam](https://muneer320.tech/). Read [Klicky's story](https://muneer320.tech/projects/klicky/) or visit the [project website](https://klicky.muneer320.tech/).
+Share your setup or recordings in [Show and tell](https://github.com/Muneer320/klicky/discussions/categories/show-and-tell), discuss an improvement in [Ideas](https://github.com/Muneer320/klicky/discussions/categories/ideas), or pick up a [good first issue](https://github.com/Muneer320/klicky/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+For reproducible bugs, [open an issue](https://github.com/Muneer320/klicky/issues/new/choose). Report software vulnerabilities [privately](https://github.com/Muneer320/klicky/security/advisories/new).
+
+Built and maintained by [Muneer Alam](https://muneer320.tech/). [Read the story](https://muneer320.tech/projects/klicky/) · [Support development](https://github.com/sponsors/Muneer320).
