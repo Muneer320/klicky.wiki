@@ -10,7 +10,7 @@ New here? Start with the [45-second demo](https://klicky.muneer320.tech/#demo), 
 | macOS | [macOS setup](https://klicky.muneer320.tech/guide.html#macos), including the menu bar helper. Apple Silicon users can also use the [Homebrew tap](https://klicky.muneer320.tech/guide.html#homebrew). |
 | Linux | [Linux setup](https://klicky.muneer320.tech/guide.html#linux): signed APT packages, Arch release packages, or a source installation. |
 
-The [installation picker](https://klicky.muneer320.tech/#install) shows the current commands and downloads. Use one installation method so that startup and updates stay predictable.
+The [installation picker](https://klicky.muneer320.tech/#install) shows the current commands and downloads. Use one installation method so that startup and updates stay predictable. The current release is [v0.8.0](https://github.com/Muneer320/klicky/releases/tag/v0.8.0); package channels can take longer to update.
 
 ## 2. Give it a sound
 
@@ -21,7 +21,7 @@ Open your [desktop controls](https://github.com/Muneer320/klicky/wiki/Desktop-co
 ## 3. Keep control of setup
 
 - Choose whether Klicky starts at login. Starting the app and enabling login startup are separate controls.
-- macOS asks for Accessibility permission; Linux needs keyboard-device access. Follow the platform guide rather than broadening permissions yourself.
+- macOS uses Input Monitoring for keyboard access and may ask for Accessibility or Device Control and Data Access; Linux needs keyboard-device access. Follow the platform guide rather than broadening permissions yourself.
 - See the [configuration guide](https://github.com/Muneer320/klicky/blob/master/docs/CONFIGURATION.md) for settings and paths.
 - See [updates and complete removal](https://github.com/Muneer320/klicky/blob/master/docs/INSTALLATION.md) before changing installation methods. Normal removal keeps settings; purge is optional.
 

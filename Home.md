@@ -6,6 +6,8 @@ Klicky brings mechanical keyboard sounds to **Linux, macOS and Windows 11**. Pic
 
 [Watch the demo](https://klicky.muneer320.tech/#demo) · [Listen to the packs](https://klicky.muneer320.tech/#sounds) · [Install Klicky](https://klicky.muneer320.tech/#install)
 
+[Klicky v0.8.0](https://github.com/Muneer320/klicky/releases/tag/v0.8.0) adds remembered audio outputs, matching desktop controls, stable branded menus, Linux bar adapters and Windows installer PATH setup. Package-manager updates can lag behind GitHub; check `klicky --version`.
+
 ## What would you like to do?
 
 | Start here | What you’ll find |
