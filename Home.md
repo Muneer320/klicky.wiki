@@ -34,6 +34,9 @@ The wiki is your starting point. Detailed commands and platform guides live with
 
 ## Make yourself at home
 
+Meet the [people behind Klicky](https://github.com/Muneer320/klicky/blob/master/CONTRIBUTORS.md), see their work and find out how to add or update your own credit.
+
+
 Share your setup or recordings in [Show and tell](https://github.com/Muneer320/klicky/discussions/categories/show-and-tell), discuss an improvement in [Ideas](https://github.com/Muneer320/klicky/discussions/categories/ideas), or pick up a [good first issue](https://github.com/Muneer320/klicky/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 For reproducible bugs, [open an issue](https://github.com/Muneer320/klicky/issues/new/choose). Report software vulnerabilities [privately](https://github.com/Muneer320/klicky/security/advisories/new).
