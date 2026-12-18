@@ -6,7 +6,7 @@ Klicky brings mechanical keyboard sounds to **Linux, macOS and Windows 11**. Pic
 
 [Watch the demo](https://klicky.muneer320.tech/#demo) · [Listen to the packs](https://klicky.muneer320.tech/#sounds) · [Install Klicky](https://klicky.muneer320.tech/#install)
 
-[Klicky v0.8.0](https://github.com/Muneer320/klicky/releases/tag/v0.8.0) adds remembered audio outputs, matching desktop controls, stable branded menus, Linux bar adapters and Windows installer PATH setup. Package-manager updates can lag behind GitHub; check `klicky --version`.
+[Klicky v0.9.0](https://github.com/Muneer320/klicky/releases/tag/v0.9.0) includes on-demand update checks in desktop helpers. Use the [audio controls](https://github.com/Muneer320/klicky/blob/master/docs/CLI.md#audio-output-controls) to follow the system default or remember a device. Package-manager updates can lag behind GitHub; check `klicky --version`.
 
 ## What would you like to do?
 
@@ -25,6 +25,7 @@ Klicky brings mechanical keyboard sounds to **Linux, macOS and Windows 11**. Pic
 | Windows tray and Store app | [Windows](https://github.com/Muneer320/klicky/blob/master/docs/WINDOWS.md) |
 | macOS menu bar | [macOS controls](https://github.com/Muneer320/klicky/blob/master/docs/INSTALLATION.md#macos) |
 | Klicky Bar on Omarchy | [Omarchy](https://github.com/Muneer320/klicky/blob/master/docs/OMARCHY.md) |
+| Other Linux desktops | [Optional Linux tray](https://github.com/Muneer320/klicky/blob/master/docs/LINUX_TRAY.md) |
 | Settings and terminal commands | [Configuration](https://github.com/Muneer320/klicky/blob/master/docs/CONFIGURATION.md) · [CLI](https://github.com/Muneer320/klicky/blob/master/docs/CLI.md) |
 | Custom recordings | [Sound packs](https://github.com/Muneer320/klicky/blob/master/docs/SOUND_PACKS.md) |
 | Permissions and privacy | [Security](https://github.com/Muneer320/klicky/blob/master/SECURITY.md) · [Privacy](https://klicky.muneer320.tech/privacy.html) |
