@@ -2,7 +2,9 @@
 
 - [Home](https://github.com/Muneer320/klicky/wiki)
 - [Getting started](https://github.com/Muneer320/klicky/wiki/Getting-started)
+- [Installation and removal](https://github.com/Muneer320/klicky/blob/master/docs/INSTALLATION.md)
 - [Desktop controls](https://github.com/Muneer320/klicky/wiki/Desktop-controls)
+- [Audio output and retry](https://github.com/Muneer320/klicky/blob/master/docs/CLI.md#audio-output-controls)
 - [Troubleshooting](https://github.com/Muneer320/klicky/blob/master/docs/TROUBLESHOOTING.md)
 - [Full user guide](https://klicky.muneer320.tech/guide.html)
 
@@ -19,5 +21,7 @@
 - [Share your setup](https://github.com/Muneer320/klicky/discussions/categories/show-and-tell)
 - [Contributing](https://github.com/Muneer320/klicky/blob/master/CONTRIBUTING.md)
 - [Contributors](https://github.com/Muneer320/klicky/blob/master/CONTRIBUTORS.md)
+- [Privacy](https://klicky.muneer320.tech/privacy.html)
+- [Security](https://github.com/Muneer320/klicky/blob/master/SECURITY.md)
 - [Code of Conduct](https://github.com/Muneer320/klicky/blob/master/CODE_OF_CONDUCT.md)
 - [Sponsor](https://github.com/sponsors/Muneer320)
